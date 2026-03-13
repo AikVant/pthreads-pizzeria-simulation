@@ -1,0 +1,11 @@
+# Compiled binaries
+pizzeria
+*.o
+*.out
+
+# IDE settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
